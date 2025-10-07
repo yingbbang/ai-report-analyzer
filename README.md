@@ -2,8 +2,7 @@
 
 ## 📘 프로젝트 개요
 AI 감사보고서 분석기는 **기업 감사보고서를 자동 수집·분석하여 회계 리스크와 재무 이상징후를 조기에 탐지**하는 인공지능 기반 분석 시스템입니다.  
-<a href="https://opendart.fss.or.kr/" target="_blank">전자공시시스템(DART)</a>
-에서 감사보고서를 자동 수집하고, **LLM + 머신러닝 모델**을 이용해 핵심 문구를 분석·요약합니다.
+[전자공시시스템(DART)](https://opendart.fss.or.kr/)에서 감사보고서를 자동 수집하고, **LLM + 머신러닝 모델**을 이용해 핵심 문구를 분석·요약합니다.
 
 > **목표:** “감사보고서 한 건당 3초 요약, 리스크 자동 탐지, 리포트 자동화”
 
@@ -105,4 +104,4 @@ $ python main.py
 
 ## 📜 라이선스
 MIT License  
-© 2025 [github.com/yingbbang]. All rights reserved.
+© 2025 -[@yingbbang](https://github.com/yingbbang). All rights reserved.
