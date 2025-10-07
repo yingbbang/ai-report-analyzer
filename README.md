@@ -1,4 +1,4 @@
-# 🧾 AI 감사보고서 분석기 (AI Audit Report Analyzer)
+# 🎯 AI 감사보고서 분석기 (AI Audit Report Analyzer)
 
 ## 📘 프로젝트 개요
 AI 감사보고서 분석기는 **기업 감사보고서를 자동 수집·분석하여 회계 리스크와 재무 이상징후를 조기에 탐지**하는 인공지능 기반 분석 시스템입니다.  
@@ -104,4 +104,4 @@ $ python main.py
 
 ## 📜 라이선스
 MIT License  
-© 2025 [Your Name or Organization]. All rights reserved.
+© 2025 [github.com/yingbbang]. All rights reserved.
